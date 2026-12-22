@@ -20,7 +20,7 @@ The project is distributed with its Python source code. See [Open source and lic
 
 - Windows 10 or Windows 11, 64-bit.
 - `autochess.exe`.
-
+- stock fish engine, download from https://github.com/official-stockfish/Stockfish/releases/tag/sf_19
 The current one-file `autochess.exe` build embeds the board-recognition assets and Stockfish. It can run without a separate Python installation or external `stockfish` folder. If you use a different build that does not include the engine, download the Windows Stockfish distribution and keep its `stockfish` directory beside `autochess.exe` as described below.
 
 ### To run from source
