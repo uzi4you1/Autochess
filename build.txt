@@ -1,0 +1,1 @@
+python -m PyInstaller --noconfirm --clean --onefile --windowed --name autochess --distpath . --workpath build\pyinstaller --specpath build --add-data '..\assets:assets' --add-binary '..\stockfish\stockfish-windows-x86-64-universal.exe:stockfish' --add-data '..\stockfish\Copying.txt:stockfish' main.py

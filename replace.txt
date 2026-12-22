@@ -1,0 +1,15 @@
+PIECE_IMAGES = {
+    (chess.WHITE, chess.KING): "assets/white_king.png",
+    (chess.WHITE, chess.QUEEN): "assets/white_queen.png",
+    (chess.WHITE, chess.ROOK): "assets/white_rook.png",
+    (chess.WHITE, chess.BISHOP): "assets/white_bishop.png",
+    (chess.WHITE, chess.KNIGHT): "assets/white_knight.png",
+    (chess.WHITE, chess.PAWN): "assets/white_pawn.png",
+
+    (chess.BLACK, chess.KING): "assets/black_king.png",
+    (chess.BLACK, chess.QUEEN): "assets/black_queen.png",
+    (chess.BLACK, chess.ROOK): "assets/black_rook.png",
+    (chess.BLACK, chess.BISHOP): "assets/black_bishop.png",
+    (chess.BLACK, chess.KNIGHT): "assets/black_knight.png",
+    (chess.BLACK, chess.PAWN): "assets/black_pawn.png",
+}

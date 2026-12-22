@@ -1,0 +1,6 @@
+python-chess>=1.999
+opencv-python>=4.8
+mss>=9.0
+Pillow>=10.0
+numpy>=1.26
+pywin32>=306
